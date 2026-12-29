@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/linktree.html", "destination": "/", "permanent": true },
+    { "source": "/linktree", "destination": "/", "permanent": true }
+  ]
+}
